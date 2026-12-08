@@ -96,13 +96,6 @@ Adaptive difficulty agents driven by player data · Game-playing agents (MCTS, C
 
 ---
 
-# 📈 Atividade no GitHub
-
-<p align="center">
-  
-</p>
----
-
 <details>
 <summary><b>🇧🇷 Versão em português</b></summary>
 
