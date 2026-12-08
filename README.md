@@ -80,6 +80,27 @@ Adaptive difficulty agents driven by player data · Game-playing agents (MCTS, C
 - 🌱 Studying **deep learning and computer vision** at LIPAI (research projects start in March 2027)
 - 💼 Open to **software engineering internships**, on-site or remote
 
+
+
+# 📊 GitHub Stats
+
+<p align="center"> <img height="180em" src="https://github-stats-extended.vercel.app/api?username=leonardogabreu&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&border_radius=12" /> <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=leonardogabreu&layout=compact&langs_count=8&theme=github_dark&border_radius=12" /> </p>
+
+---
+
+# 🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=leonardogabreu&theme=github-dark-blue&hide_border=false&border_radius=12" />
+</p>
+
+---
+
+# 📈 Atividade no GitHub
+
+<p align="center">
+  
+</p>
 ---
 
 <details>
