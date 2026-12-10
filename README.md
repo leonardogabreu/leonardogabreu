@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Leonardo Abreu 👋</h1>
 
 <p align="center">
-  <b>Computer Science student at UFU (Brazil) · Game dev with C#/Unity · Growing into AI, computer vision and deep learning</b>
+  <b>Computer Science student at UFU (Brazil) · Dev with C#/.NET · Knowledge in Unity · Growing into AI, Computer Vision and Deep Learning</b>
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
 
 ## About me
 
-I'm a Computer Science undergraduate at the **Federal University of Uberlândia (UFU)**, graduating in **June 2028**, and I'm looking for a **software engineering internship**.
+I'm a Computer Science undergraduate at the **Federal University of Uberlândia (UFU)**, graduating in **June 2028**, and I'm looking for an opportunity to collaborate, being either at an internship or in collaborative projects. Looking foward to apply my C#/.NET knowledge in software engineering in genereal, not only in games!
 
 - Former **Software Engineering Intern at fShark Studio**, writing C# in Unity for a fighting-themed trading card game: built lots of new features to the game, UI with UI Toolkit, automated tests, and developed part of an **AI player built with MCTS and CFR**.
 - **PIBIC-funded researcher** on serious games with **adaptive difficulty** for young children, mainly children with Down syndrome.
